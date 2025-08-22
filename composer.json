@@ -1,0 +1,6 @@
+{
+    "require": {
+        "flightphp/core": "^3.17",
+        "flightphp/session": "^0.3.0"
+    }
+}
